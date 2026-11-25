@@ -9,6 +9,7 @@ Projeto final da disciplina de **Arquitetura de Software**: aplicação completa
 - **Cleiton Mizael**
 - **Pedro Davi**
 - **Natanael Lucas**
+- **Thiago de Lima**
 
 ---
 
